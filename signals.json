@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-11-28T10:18+00:00",
- "price": 59364,
+ "updated_at": "2026-11-28T19:56+00:00",
+ "price": 59286,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": false,
-   "detail": "Prix 59,364 $ vs prix réalisé 53,181 $ (MVRV 1.12)",
+   "detail": "Prix 59,286 $ vs prix réalisé 53,181 $ (MVRV 1.11)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
    "lag": "prix réalisé au 2026-11-21 (J-7, gratuit)"
   },
   "sth": {
    "label": "Détenteurs récents en perte > 20 %",
    "on": false,
-   "detail": "Prix / revient des < 5 mois (72,828 $) = 0.82",
+   "detail": "Prix / revient des < 5 mois (72,828 $) = 0.81",
    "rule": "Ratio < 0.8 : ventes paniques des acheteurs récents",
    "lag": "revient au 2026-11-21 (J-7)"
   },
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Positions ouvertes -0.9 % / 1 j · funding +0.0051 % · prix -3.6 % / 24 h",
+   "detail": "Positions ouvertes -0.2 % / 1 j · funding +0.0058 % · prix -0.9 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
@@ -40,7 +40,7 @@
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": false,
-   "detail": "Prime Coinbase -0.006 % · ETF 27 Nov 2026 : -389 M$ (après 7 j de sorties)",
+   "detail": "Prime Coinbase -0.015 % · ETF 27 Nov 2026 : -389 M$ (après 7 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Positions ouvertes -0.9 % · funding +0.0051 % · prix -3.6 %",
+  "detail": "Positions ouvertes -0.2 % · funding +0.0058 % · prix -0.9 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 0,
