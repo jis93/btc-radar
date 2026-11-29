@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-11-28T19:56+00:00",
- "price": 59286,
+ "updated_at": "2026-11-29T01:13+00:00",
+ "price": 59156,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": false,
-   "detail": "Prix 59,286 $ vs prix réalisé 53,181 $ (MVRV 1.11)",
+   "detail": "Prix 59,156 $ vs prix réalisé 53,175 $ (MVRV 1.11)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
-   "lag": "prix réalisé au 2026-11-21 (J-7, gratuit)"
+   "lag": "prix réalisé au 2026-11-22 (J-7, gratuit)"
   },
   "sth": {
    "label": "Détenteurs récents en perte > 20 %",
    "on": false,
-   "detail": "Prix / revient des < 5 mois (72,828 $) = 0.81",
+   "detail": "Prix / revient des < 5 mois (72,722 $) = 0.81",
    "rule": "Ratio < 0.8 : ventes paniques des acheteurs récents",
-   "lag": "revient au 2026-11-21 (J-7)"
+   "lag": "revient au 2026-11-22 (J-7)"
   },
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Positions ouvertes -0.2 % / 1 j · funding +0.0058 % · prix -0.9 % / 24 h",
+   "detail": "Positions ouvertes -0.2 % / 1 j · funding +0.0045 % · prix -1.4 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
@@ -33,14 +33,14 @@
   "candle": {
    "label": "Bougie de capitulation",
    "on": false,
-   "detail": "2026-11-27 : amplitude 5.7 %, mèche basse 34 %, volume ×1.37 (plus-bas 58,700 $ → clôture 59,858 $)",
+   "detail": "2026-11-28 : amplitude 2.3 %, mèche basse 36 %, volume ×0.41 (plus-bas 58,825 $ → clôture 59,316 $)",
    "rule": "Amplitude ≥ 6 %, mèche basse ≥ 50 %, clôture dans la moitié haute, volume ≥ ×1.8",
    "lag": "clôture journalière (UTC)"
   },
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": false,
-   "detail": "Prime Coinbase -0.015 % · ETF 27 Nov 2026 : -389 M$ (après 7 j de sorties)",
+   "detail": "Prime Coinbase -0.008 % · ETF 27 Nov 2026 : -389 M$ (après 7 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Positions ouvertes -0.2 % · funding +0.0058 % · prix -0.9 %",
+  "detail": "Positions ouvertes -0.2 % · funding +0.0045 % · prix -1.4 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 0,
@@ -65,8 +65,8 @@
   }
  ],
  "realized_cache": {
-  "realized": 53181,
-  "sth_realized": 72828,
-  "asof": "2026-11-21"
+  "realized": 53175,
+  "sth_realized": 72722,
+  "asof": "2026-11-22"
  }
 }
