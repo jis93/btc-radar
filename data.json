@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-11-28T15:45+00:00",
+ "updated_at": "2026-11-29T15:46+00:00",
  "prices": {
-  "btc_usd": 59211,
-  "btc_24h_pct": -1.45,
-  "btc_mcap_usd": 1191191983048.1475,
-  "brent_usd": 95.44,
-  "brent_14d_pct": -0.4,
+  "btc_usd": 59947,
+  "btc_24h_pct": 1.21,
+  "btc_mcap_usd": 1205495317564.9026,
+  "brent_usd": 90.84,
+  "brent_14d_pct": -5.2,
   "spx": 7297,
   "spx_drawdown_pct": -6.7,
   "nvda_drawdown_pct": -37.1,
-  "fear_greed": 10,
-  "funding_rate_pct": 0.0046,
-  "hashrate_30d_pct": -3.3,
+  "fear_greed": 11,
+  "funding_rate_pct": 0.0051,
+  "hashrate_30d_pct": -6.5,
   "etf_last_day_musd": -389.0,
-  "etf_flows_15d_musd": -4498.4,
+  "etf_flows_15d_musd": -4297.4,
   "sox_drawdown_pct": -30.5,
   "sox_10d_pct": -12.6,
   "corr30_btc_brent": -0.31,
@@ -47,7 +47,7 @@
    "changed": false,
    "error": "HTTPError"
   },
-  "checked_at": "2026-11-28T15:45+00:00",
+  "checked_at": "2026-11-29T15:46+00:00",
   "note": "GROQ_API_KEY absent — jugements inchangés",
   "sentiment": {
    "sentiment": "euphoria",
@@ -57,11 +57,11 @@
    "error": "HTTPError"
   },
   "sentiment_posts": {
-   "sentiment": "euphoria",
-   "evidence": "Posts like \"Trending LFG\", \"Go all in now, log off, and come back christmas to $100k per bitcoin\" and \"get ready for >$32k btc >$600 eth >$19 sol by christmas morning\" show strong price‑target hype and all‑in optimism.",
+   "sentiment": "optimism",
+   "evidence": "StockTwits: \"the run back will be fast and glorious!\"; \"just bought some more Bitcoin\"; /biz/: \"Day 714 of cyber/cypherpunk posting until Bitcoin hits 1,000,000$\"",
    "confidence": "high",
-   "sample_size": 24,
-   "stocktwits_bull_pct": 57
+   "sample_size": 23,
+   "stocktwits_bull_pct": 45
   }
  },
  "indicators": {
@@ -70,7 +70,7 @@
    "weight": 20,
    "score": 0,
    "state": "bad",
-   "detail": "Sorties nettes 15 j : -4498 M$",
+   "detail": "Sorties nettes 15 j : -4297 M$",
    "flip": "Vert : 2-3 semaines d'entrées nettes cumulées"
   },
   "fed_pivot": {
@@ -84,9 +84,9 @@
   "oil_channel": {
    "label": "Canal pétrole → inflation",
    "weight": 3,
-   "score": 50,
-   "state": "warn",
-   "detail": "Brent 95.44 $ (-0.4 % / 14 j) — stabilisé · corr. 30 j BTC/Brent -0.31, BTC/Nasdaq +0.73",
+   "score": 100,
+   "state": "ok",
+   "detail": "Brent 90.84 $ (-5.2 % / 14 j) — détente · corr. 30 j BTC/Brent -0.31, BTC/Nasdaq +0.73",
    "flip": "Vert : Brent stable/en baisse plusieurs semaines ou désescalade actée"
   },
   "tech_contagion": {
@@ -102,7 +102,7 @@
    "weight": 15,
    "score": 100,
    "state": "ok",
-   "detail": "J+418 depuis le top (fenêtre 363-384 j : dépassée)",
+   "detail": "J+419 depuis le top (fenêtre 363-384 j : dépassée)",
    "flip": "Vert : entrée dans la fenêtre du 4-17 octobre 2026"
   },
   "miners": {
@@ -110,7 +110,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Hashrate -3.3 % / 30 j — purge en cours de stabilisation",
+   "detail": "Hashrate -6.5 % / 30 j — purge en cours de stabilisation",
    "flip": "Vert : hashrate qui remonte après la purge"
   },
   "leverage_purge": {
@@ -118,19 +118,19 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Stress partiel (F&G 10, NVDA -37.1 % vs plus haut 3 m)",
+   "detail": "Stress partiel (F&G 11, NVDA -37.1 % vs plus haut 3 m)",
    "flip": "Vert : liquidation majeure réalisée et absorbée"
   },
   "sentiment": {
    "label": "Sentiment réseaux (contrarien)",
    "weight": 10,
-   "score": 20,
+   "score": 32,
    "state": "bad",
-   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : euphorie · StockTwits 57% bullish — Posts like \"Trending LFG\", \"Go all in now, log off, and come back christmas to $100k per bitcoin\" and \"get ready for >$32k btc >$600 eth >$19 sol by christmas morning\" show strong price‑target hype and all‑in optimism.",
+   "detail": "Presse : neutre · Forums (23 posts Reddit/StockTwits/biz) : optimisme · StockTwits 45% bullish — StockTwits: \"the run back will be fast and glorious!\"; \"just bought some more Bitcoin\"; /biz/: \"Day 714 of cyber/cypherpunk posting until Bitcoin hits 1,000,000$\"",
    "flip": "Vert : capitulation ou apathie généralisée ('BTC est mort')"
   }
  },
- "score": 38,
+ "score": 41,
  "alerts": [
   {
    "key": "nvda",
@@ -152,22 +152,22 @@
   ],
   "shallow_bottom": 57950,
   "shallow_drawdown_pct": -54.1,
-  "current_drawdown_pct": -53.1,
-  "days_since_ath": 418,
+  "current_drawdown_pct": -52.5,
+  "days_since_ath": 419,
   "calendar_norm_days": 390,
   "low_seen_days": 268,
   "v1_excess": "purgé/neutre",
-  "v1_detail": "rallye +2% depuis $58k, funding 0.0046%",
+  "v1_detail": "rallye +3% depuis $58k, funding 0.0051%",
   "v2_buyer": "institutionnel en retrait (sorties ETF)",
-  "v3_shock": "guerre Iran / pétrole $95 + contagion IA (NVDA -37%)",
+  "v3_shock": "guerre Iran / pétrole $91 + contagion IA (NVDA -37%)",
   "verdict": "Configuration mixte — le modèle n'a pas de branche dominante.",
   "lean": "indéterminé",
   "confidence": "faible (n=4 cycles ; V2-institutionnel non testé hors 2026)"
  },
  "corridor": {
-  "support": 49701,
-  "fair": 121223,
-  "resistance": 318815,
+  "support": 49737,
+  "fair": 121309,
+  "resistance": 319042,
   "projections": [
    {
     "cycle": "HC4 · halving 2024",
@@ -186,48 +186,48 @@
    }
   ],
   "note": "Power Law recalibré sur les prix réels (fair ≈ ATH). Bande ~6x inhérente au modèle → outil de CONTEXTE (zone chère/bon marché), pas de niveaux précis. Curve-fit, pas une loi.",
-  "position_pct": 9,
+  "position_pct": 10,
   "zone": "bas du corridor (historiquement bon marché)"
  },
  "ranges": {
-  "price": 59211,
-  "sigma_week_pct": 5.5,
-  "trend_ann_pct": -21,
+  "price": 59947,
+  "sigma_week_pct": 5.2,
+  "trend_ann_pct": -23,
   "bands": {
    "w1": {
-    "median": 59398,
-    "lo80": 55380,
-    "hi80": 63708,
-    "lo95": 53364,
-    "hi95": 66114
+    "median": 60110,
+    "lo80": 56249,
+    "hi80": 64236,
+    "lo95": 54307,
+    "hi95": 66533
    },
    "w4": {
-    "median": 59962,
-    "lo80": 51628,
-    "hi80": 69641,
-    "lo95": 47697,
-    "hi95": 75381
+    "median": 60601,
+    "lo80": 52465,
+    "hi80": 69998,
+    "lo95": 48611,
+    "hi95": 75548
    },
    "w13": {
-    "median": 61687,
-    "lo80": 44880,
-    "hi80": 84789,
-    "lo95": 37925,
-    "hi95": 100338
+    "median": 62098,
+    "lo80": 45324,
+    "hi80": 85080,
+    "lo95": 38366,
+    "hi95": 100511
    }
   },
   "levels": [
    {
     "level": 50000,
-    "prob_13w_pct": 36
+    "prob_13w_pct": 34
    },
    {
     "level": 60000,
-    "prob_13w_pct": 88
+    "prob_13w_pct": 91
    },
    {
     "level": 70000,
-    "prob_13w_pct": 48
+    "prob_13w_pct": 50
    },
    {
     "level": 100000,
@@ -240,12 +240,12 @@
   ],
   "calibration": {
    "w1": {
-    "n": 54,
-    "hit_pct": 81
+    "n": 55,
+    "hit_pct": 82
    },
    "w4": {
-    "n": 33,
-    "hit_pct": 52
+    "n": 34,
+    "hit_pct": 50
    }
   },
   "cycle": {
@@ -254,7 +254,7 @@
    "next_tilt_ann_pct": -6,
    "next_change": "2027-04-19"
   },
-  "move_7d_pct": -1.5,
+  "move_7d_pct": -2.0,
   "regime_alert": false
  }
 }
