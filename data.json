@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-03T07:54+00:00",
+ "updated_at": "2026-12-04T15:08+00:00",
  "prices": {
-  "btc_usd": 56234,
-  "btc_24h_pct": -6.27,
-  "btc_mcap_usd": 1131045948587.5989,
-  "brent_usd": 92.21,
-  "brent_14d_pct": 0.3,
-  "spx": 7401,
-  "spx_drawdown_pct": -5.3,
-  "nvda_drawdown_pct": -36.6,
-  "fear_greed": 13,
-  "funding_rate_pct": 0.0014,
-  "hashrate_30d_pct": -7.2,
-  "etf_last_day_musd": 190.2,
-  "etf_flows_15d_musd": -3980.8,
-  "sox_drawdown_pct": -27.2,
-  "sox_10d_pct": -0.2,
-  "corr30_btc_brent": -0.29,
-  "corr30_btc_nasdaq": 0.75
+  "btc_usd": 51477,
+  "btc_24h_pct": -2.41,
+  "btc_mcap_usd": 1035482322076.227,
+  "brent_usd": 88.23,
+  "brent_14d_pct": -4.1,
+  "spx": 7330,
+  "spx_drawdown_pct": -6.3,
+  "nvda_drawdown_pct": -42.1,
+  "fear_greed": 6,
+  "funding_rate_pct": 0.0075,
+  "hashrate_30d_pct": -5.4,
+  "etf_last_day_musd": 0.0,
+  "etf_flows_15d_musd": -4696.4,
+  "sox_drawdown_pct": -29.1,
+  "sox_10d_pct": -0.5,
+  "corr30_btc_brent": -0.17,
+  "corr30_btc_nasdaq": 0.57
  },
  "judge": {
   "ceasefire": {
@@ -47,7 +47,7 @@
    "changed": false,
    "error": "HTTPError"
   },
-  "checked_at": "2026-12-03T07:54+00:00",
+  "checked_at": "2026-12-04T15:08+00:00",
   "note": "GROQ_API_KEY absent — jugements inchangés",
   "sentiment": {
    "sentiment": "euphoria",
@@ -57,11 +57,11 @@
    "error": "HTTPError"
   },
   "sentiment_posts": {
-   "sentiment": "capitulation",
-   "evidence": "we’re crashhingggg selll NOWWW; Sell half of crypto to reduce risk of it being cracked? I have 4.0 BTC; Check the news BTC is $137 and dropping",
+   "sentiment": "fear",
+   "evidence": "‘What would make you admit it’s over?’, ‘my entire networth is 13 btc… i feel like i’m just gonna go down with the ship’, ‘I hope it drops under $15,000, i want to buy cheap bitcoin’",
    "confidence": "high",
    "sample_size": 24,
-   "stocktwits_bull_pct": 14
+   "stocktwits_bull_pct": 38
   }
  },
  "indicators": {
@@ -70,7 +70,7 @@
    "weight": 20,
    "score": 0,
    "state": "bad",
-   "detail": "Sorties nettes 15 j : -3981 M$",
+   "detail": "Sorties nettes 15 j : -4696 M$",
    "flip": "Vert : 2-3 semaines d'entrées nettes cumulées"
   },
   "fed_pivot": {
@@ -84,9 +84,9 @@
   "oil_channel": {
    "label": "Canal pétrole → inflation",
    "weight": 3,
-   "score": 50,
-   "state": "warn",
-   "detail": "Brent 92.21 $ (+0.3 % / 14 j) — stabilisé · corr. 30 j BTC/Brent -0.29, BTC/Nasdaq +0.75",
+   "score": 100,
+   "state": "ok",
+   "detail": "Brent 88.23 $ (-4.1 % / 14 j) — détente · corr. 30 j BTC/Brent -0.17, BTC/Nasdaq +0.57",
    "flip": "Vert : Brent stable/en baisse plusieurs semaines ou désescalade actée"
   },
   "tech_contagion": {
@@ -94,7 +94,7 @@
    "weight": 12,
    "score": 35,
    "state": "warn",
-   "detail": "Semis -27.2 % vs plus haut, -0.2 % / 10 séances — stress sans rebond (NVDA -36.6 %) · corr. 30 j BTC/Brent -0.29, BTC/Nasdaq +0.75",
+   "detail": "Semis -29.1 % vs plus haut, -0.5 % / 10 séances — stress sans rebond (NVDA -42.1 %) · corr. 30 j BTC/Brent -0.17, BTC/Nasdaq +0.57",
    "flip": "Vert : semis qui se stabilisent/rebondissent après la purge, ou BTC qui se décorrèle du Nasdaq"
   },
   "cycle_clock": {
@@ -102,7 +102,7 @@
    "weight": 15,
    "score": 100,
    "state": "ok",
-   "detail": "J+423 depuis le top (fenêtre 363-384 j : dépassée)",
+   "detail": "J+424 depuis le top (fenêtre 363-384 j : dépassée)",
    "flip": "Vert : entrée dans la fenêtre du 4-17 octobre 2026"
   },
   "miners": {
@@ -110,7 +110,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Hashrate -7.2 % / 30 j — purge en cours de stabilisation",
+   "detail": "Hashrate -5.4 % / 30 j — purge en cours de stabilisation",
    "flip": "Vert : hashrate qui remonte après la purge"
   },
   "leverage_purge": {
@@ -118,15 +118,15 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Stress partiel (F&G 13, NVDA -36.6 % vs plus haut 3 m)",
+   "detail": "Stress partiel (F&G 6, NVDA -42.1 % vs plus haut 3 m)",
    "flip": "Vert : liquidation majeure réalisée et absorbée"
   },
   "sentiment": {
    "label": "Sentiment réseaux (contrarien)",
    "weight": 10,
-   "score": 65,
+   "score": 50,
    "state": "warn",
-   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : capitulation · StockTwits 14% bullish — we’re crashhingggg selll NOWWW; Sell half of crypto to reduce risk of it being cracked? I have 4.0 BTC; Check the news BTC is $137 and dropping",
+   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : peur · StockTwits 38% bullish — ‘What would make you admit it’s over?’, ‘my entire networth is 13 btc… i feel like i’m just gonna go down with the ship’, ‘I hope it drops under $15,000, i want to buy cheap bitcoin’",
    "flip": "Vert : capitulation ou apathie généralisée ('BTC est mort')"
   }
  },
@@ -134,7 +134,7 @@
  "alerts": [
   {
    "key": "nvda",
-   "label": "NVDA -36.6 % vs plus haut — contagion IA possible",
+   "label": "NVDA -42.1 % vs plus haut — contagion IA possible",
    "changed": false,
    "justification": "",
    "source": ""
@@ -152,22 +152,22 @@
   ],
   "shallow_bottom": 57950,
   "shallow_drawdown_pct": -54.1,
-  "current_drawdown_pct": -55.5,
-  "days_since_ath": 423,
+  "current_drawdown_pct": -59.2,
+  "days_since_ath": 424,
   "calendar_norm_days": 390,
   "low_seen_days": 268,
   "v1_excess": "purgé/neutre",
-  "v1_detail": "rallye +-3% depuis $58k, funding 0.0014%",
+  "v1_detail": "rallye +-11% depuis $58k, funding 0.0075%",
   "v2_buyer": "institutionnel en retrait (sorties ETF)",
-  "v3_shock": "guerre Iran / pétrole $92 + contagion IA (NVDA -37%)",
+  "v3_shock": "guerre Iran / pétrole $88 + contagion IA (NVDA -42%)",
   "verdict": "Configuration mixte — le modèle n'a pas de branche dominante.",
   "lean": "indéterminé",
   "confidence": "faible (n=4 cycles ; V2-institutionnel non testé hors 2026)"
  },
  "corridor": {
-  "support": 49878,
-  "fair": 121654,
-  "resistance": 319949,
+  "support": 49913,
+  "fair": 121740,
+  "resistance": 320176,
   "projections": [
    {
     "cycle": "HC4 · halving 2024",
@@ -186,52 +186,52 @@
    }
   ],
   "note": "Power Law recalibré sur les prix réels (fair ≈ ATH). Bande ~6x inhérente au modèle → outil de CONTEXTE (zone chère/bon marché), pas de niveaux précis. Curve-fit, pas une loi.",
-  "position_pct": 6,
+  "position_pct": 2,
   "zone": "bas du corridor (historiquement bon marché)"
  },
  "ranges": {
-  "price": 56234,
-  "sigma_week_pct": 5.7,
-  "trend_ann_pct": -23,
+  "price": 51477,
+  "sigma_week_pct": 6.5,
+  "trend_ann_pct": -24,
   "bands": {
    "w1": {
-    "median": 56385,
-    "lo80": 52422,
-    "hi80": 60646,
-    "lo95": 50439,
-    "hi95": 63031
+    "median": 51606,
+    "lo80": 47494,
+    "hi80": 56075,
+    "lo95": 45451,
+    "hi95": 58595
    },
    "w4": {
-    "median": 56839,
-    "lo80": 48617,
-    "hi80": 66451,
-    "lo95": 44758,
-    "hi95": 72181
+    "median": 51996,
+    "lo80": 43710,
+    "hi80": 61853,
+    "lo95": 39873,
+    "hi95": 67806
    },
    "w13": {
-    "median": 58223,
-    "lo80": 41678,
-    "hi80": 81335,
-    "lo95": 34919,
-    "hi95": 97081
+    "median": 53184,
+    "lo80": 37312,
+    "hi80": 75808,
+    "lo95": 30929,
+    "hi95": 91453
    }
   },
   "levels": [
    {
     "level": 50000,
-    "prob_13w_pct": 52
+    "prob_13w_pct": 78
    },
    {
     "level": 60000,
-    "prob_13w_pct": 74
+    "prob_13w_pct": 53
    },
    {
     "level": 70000,
-    "prob_13w_pct": 38
+    "prob_13w_pct": 24
    },
    {
     "level": 100000,
-    "prob_13w_pct": 3
+    "prob_13w_pct": 1
    },
    {
     "level": 126000,
@@ -240,12 +240,12 @@
   ],
   "calibration": {
    "w1": {
-    "n": 59,
-    "hit_pct": 83
+    "n": 60,
+    "hit_pct": 82
    },
    "w4": {
-    "n": 38,
-    "hit_pct": 45
+    "n": 39,
+    "hit_pct": 44
    }
   },
   "cycle": {
@@ -254,7 +254,7 @@
    "next_tilt_ann_pct": -6,
    "next_change": "2027-04-19"
   },
-  "move_7d_pct": -7.0,
-  "regime_alert": false
+  "move_7d_pct": -14.0,
+  "regime_alert": true
  }
 }
