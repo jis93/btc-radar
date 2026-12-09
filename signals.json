@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-09T04:45+00:00",
- "price": 47446,
+ "updated_at": "2026-12-09T20:44+00:00",
+ "price": 50030,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": true,
-   "detail": "Prix 47,446 $ vs prix réalisé 52,784 $ (MVRV 0.90)",
+   "detail": "Prix 50,030 $ vs prix réalisé 52,784 $ (MVRV 0.95)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
    "lag": "prix réalisé au 2026-12-02 (J-7, gratuit)"
   },
   "sth": {
    "label": "Détenteurs récents en perte > 20 %",
    "on": true,
-   "detail": "Prix / revient des < 5 mois (71,231 $) = 0.67",
+   "detail": "Prix / revient des < 5 mois (71,231 $) = 0.70",
    "rule": "Ratio < 0.8 : ventes paniques des acheteurs récents",
    "lag": "revient au 2026-12-02 (J-7)"
   },
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Positions ouvertes -9.2 % / 1 j · funding +0.0044 % · prix +0.7 % / 24 h",
+   "detail": "Positions ouvertes +5.7 % / 1 j · funding -0.0053 % · prix +5.1 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
   "resilience": {
    "label": "BTC résiste à une mauvaise séance tech",
    "on": false,
-   "detail": "Donnée indisponible",
+   "detail": "Séance du 2026-12-09 : semis +0.9 % · NVDA +0.4 % · BTC même jour +5.8 %",
    "rule": "Semis ≤ -3 % ou NVDA ≤ -5 % sur la séance, et BTC ≥ 0 le même jour — vendeurs épuisés",
    "lag": "temps réel"
   },
@@ -40,7 +40,7 @@
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": false,
-   "detail": "Prime Coinbase -0.008 % · ETF 08 Dec 2026 : -16 M$ (après 0 j de sorties)",
+   "detail": "Prime Coinbase +0.013 % · ETF 09 Dec 2026 : +0 M$ (après 0 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Positions ouvertes -9.2 % · funding +0.0044 % · prix +0.7 %",
+  "detail": "Positions ouvertes +5.7 % · funding -0.0053 % · prix +5.1 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 2,
