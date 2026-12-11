@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-10T23:12+00:00",
+ "updated_at": "2026-12-11T23:48+00:00",
  "prices": {
-  "btc_usd": 46979,
-  "btc_24h_pct": -6.57,
-  "btc_mcap_usd": 945369768198.0298,
-  "brent_usd": 89.59,
-  "brent_14d_pct": -5.3,
-  "spx": 7047,
-  "spx_drawdown_pct": -9.9,
-  "nvda_drawdown_pct": -47.5,
+  "btc_usd": 46886,
+  "btc_24h_pct": -0.31,
+  "btc_mcap_usd": 943166385107.3757,
+  "brent_usd": 82.74,
+  "brent_14d_pct": -13.3,
+  "spx": 7066,
+  "spx_drawdown_pct": -9.6,
+  "nvda_drawdown_pct": -46.7,
   "fear_greed": 5,
-  "funding_rate_pct": 0.0027,
-  "hashrate_30d_pct": 1.1,
+  "funding_rate_pct": -0.0059,
+  "hashrate_30d_pct": 2.1,
   "etf_last_day_musd": 0.0,
-  "etf_flows_15d_musd": -2632.8,
-  "sox_drawdown_pct": -33.5,
-  "sox_10d_pct": 0.2,
-  "corr30_btc_brent": -0.15,
+  "etf_flows_15d_musd": -2673.6,
+  "sox_drawdown_pct": -30.6,
+  "sox_10d_pct": -0.2,
+  "corr30_btc_brent": -0.18,
   "corr30_btc_nasdaq": 0.49
  },
  "judge": {
@@ -47,7 +47,7 @@
    "changed": false,
    "error": "HTTPError"
   },
-  "checked_at": "2026-12-10T23:12+00:00",
+  "checked_at": "2026-12-11T23:48+00:00",
   "note": "GROQ_API_KEY absent — jugements inchangés",
   "sentiment": {
    "sentiment": "euphoria",
@@ -58,10 +58,10 @@
   },
   "sentiment_posts": {
    "sentiment": "fear",
-   "evidence": "“$BTC.X overleveraged money exiting”, “Michael Burry announces BTC short position BTC IS FUCKED”, “Day 3 of posting a character from Satoshi's private key until Bitcoin hits 0”",
+   "evidence": "Michael Burry announces BTC short position BTC IS FUCKED; Day 4 of posting a character from Satoshi's private key until Bitcoin hits 0",
    "confidence": "high",
    "sample_size": 24,
-   "stocktwits_bull_pct": 43
+   "stocktwits_bull_pct": 89
   }
  },
  "indicators": {
@@ -70,7 +70,7 @@
    "weight": 20,
    "score": 0,
    "state": "bad",
-   "detail": "Sorties nettes 15 j : -2633 M$",
+   "detail": "Sorties nettes 15 j : -2674 M$",
    "flip": "Vert : 2-3 semaines d'entrées nettes cumulées"
   },
   "fed_pivot": {
@@ -86,7 +86,7 @@
    "weight": 3,
    "score": 100,
    "state": "ok",
-   "detail": "Brent 89.59 $ (-5.3 % / 14 j) — détente · corr. 30 j BTC/Brent -0.15, BTC/Nasdaq +0.49",
+   "detail": "Brent 82.74 $ (-13.3 % / 14 j) — détente · corr. 30 j BTC/Brent -0.18, BTC/Nasdaq +0.49",
    "flip": "Vert : Brent stable/en baisse plusieurs semaines ou désescalade actée"
   },
   "tech_contagion": {
@@ -94,7 +94,7 @@
    "weight": 12,
    "score": 35,
    "state": "warn",
-   "detail": "Semis -33.5 % vs plus haut, +0.2 % / 10 séances — stress sans rebond (NVDA -47.5 %) · corr. 30 j BTC/Brent -0.15, BTC/Nasdaq +0.49",
+   "detail": "Semis -30.6 % vs plus haut, -0.2 % / 10 séances — stress sans rebond (NVDA -46.7 %) · corr. 30 j BTC/Brent -0.18, BTC/Nasdaq +0.49",
    "flip": "Vert : semis qui se stabilisent/rebondissent après la purge, ou BTC qui se décorrèle du Nasdaq"
   },
   "cycle_clock": {
@@ -102,23 +102,23 @@
    "weight": 15,
    "score": 100,
    "state": "ok",
-   "detail": "J+430 depuis le top (fenêtre 363-384 j : dépassée)",
+   "detail": "J+431 depuis le top (fenêtre 363-384 j : dépassée)",
    "flip": "Vert : entrée dans la fenêtre du 4-17 octobre 2026"
   },
   "miners": {
    "label": "Capitulation des mineurs",
    "weight": 10,
-   "score": 50,
-   "state": "warn",
-   "detail": "Hashrate +1.1 % / 30 j — purge en cours de stabilisation",
+   "score": 100,
+   "state": "ok",
+   "detail": "Hashrate +2.1 % / 30 j — reprise, capitulation derrière",
    "flip": "Vert : hashrate qui remonte après la purge"
   },
   "leverage_purge": {
    "label": "Purge finale du levier",
    "weight": 10,
-   "score": 50,
-   "state": "warn",
-   "detail": "Stress partiel (F&G 5, NVDA -47.5 % vs plus haut 3 m)",
+   "score": 100,
+   "state": "ok",
+   "detail": "Peur extrême (F&G 5) + funding négatif — purge en cours/réalisée",
    "flip": "Vert : liquidation majeure réalisée et absorbée"
   },
   "sentiment": {
@@ -126,15 +126,15 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : peur · StockTwits 43% bullish — “$BTC.X overleveraged money exiting”, “Michael Burry announces BTC short position BTC IS FUCKED”, “Day 3 of posting a character from Satoshi's private key until Bitcoin hits 0”",
+   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : peur · StockTwits 89% bullish — Michael Burry announces BTC short position BTC IS FUCKED; Day 4 of posting a character from Satoshi's private key until Bitcoin hits 0",
    "flip": "Vert : capitulation ou apathie généralisée ('BTC est mort')"
   }
  },
- "score": 47,
+ "score": 57,
  "alerts": [
   {
    "key": "nvda",
-   "label": "NVDA -47.5 % vs plus haut — contagion IA possible",
+   "label": "NVDA -46.7 % vs plus haut — contagion IA possible",
    "changed": false,
    "justification": "",
    "source": ""
@@ -152,22 +152,22 @@
   ],
   "shallow_bottom": 57950,
   "shallow_drawdown_pct": -54.1,
-  "current_drawdown_pct": -62.8,
-  "days_since_ath": 430,
+  "current_drawdown_pct": -62.9,
+  "days_since_ath": 431,
   "calendar_norm_days": 390,
   "low_seen_days": 268,
   "v1_excess": "purgé/neutre",
-  "v1_detail": "rallye +-19% depuis $58k, funding 0.0027%",
+  "v1_detail": "rallye +-19% depuis $58k, funding -0.0059%",
   "v2_buyer": "institutionnel en retrait (sorties ETF)",
-  "v3_shock": "guerre Iran / pétrole $90 + contagion IA (NVDA -48%)",
+  "v3_shock": "contagion IA (NVDA -47%)",
   "verdict": "Configuration mixte — le modèle n'a pas de branche dominante.",
   "lean": "indéterminé",
   "confidence": "faible (n=4 cycles ; V2-institutionnel non testé hors 2026)"
  },
  "corridor": {
-  "support": 50126,
-  "fair": 122259,
-  "resistance": 321541,
+  "support": 50162,
+  "fair": 122346,
+  "resistance": 321769,
   "projections": [
    {
     "cycle": "HC4 · halving 2024",
@@ -190,48 +190,48 @@
   "zone": "bas du corridor (historiquement bon marché)"
  },
  "ranges": {
-  "price": 46979,
-  "sigma_week_pct": 6.6,
-  "trend_ann_pct": -27,
+  "price": 46886,
+  "sigma_week_pct": 8.9,
+  "trend_ann_pct": -26,
   "bands": {
    "w1": {
-    "median": 47071,
-    "lo80": 43268,
-    "hi80": 51208,
-    "lo95": 41382,
-    "hi95": 53542
+    "median": 46989,
+    "lo80": 41947,
+    "hi80": 52636,
+    "lo95": 39501,
+    "hi95": 55895
    },
    "w4": {
-    "median": 47348,
-    "lo80": 39681,
-    "hi80": 56496,
-    "lo95": 36139,
-    "hi95": 62033
+    "median": 47298,
+    "lo80": 37603,
+    "hi80": 59492,
+    "lo95": 33303,
+    "hi95": 67173
    },
    "w13": {
-    "median": 48188,
-    "lo80": 33519,
-    "hi80": 69277,
-    "lo95": 27659,
-    "hi95": 83953
+    "median": 48237,
+    "lo80": 31217,
+    "hi80": 74537,
+    "lo95": 24795,
+    "hi95": 93844
    }
   },
   "levels": [
    {
     "level": 50000,
-    "prob_13w_pct": 74
+    "prob_13w_pct": 75
    },
    {
     "level": 60000,
-    "prob_13w_pct": 35
+    "prob_13w_pct": 41
    },
    {
     "level": 70000,
-    "prob_13w_pct": 14
+    "prob_13w_pct": 20
    },
    {
     "level": 100000,
-    "prob_13w_pct": 1
+    "prob_13w_pct": 2
    },
    {
     "level": 126000,
@@ -240,21 +240,21 @@
   ],
   "calibration": {
    "w1": {
-    "n": 65,
-    "hit_pct": 74
+    "n": 66,
+    "hit_pct": 73
    },
    "w4": {
-    "n": 45,
-    "hit_pct": 38
+    "n": 46,
+    "hit_pct": 37
    }
   },
   "cycle": {
-   "years_since_halving": 2.64,
+   "years_since_halving": 2.65,
    "tilt_ann_pct": 37,
    "next_tilt_ann_pct": -6,
    "next_change": "2027-04-19"
   },
-  "move_7d_pct": -11.0,
+  "move_7d_pct": 3.4,
   "regime_alert": false
  }
 }
