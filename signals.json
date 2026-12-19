@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-19T16:57+00:00",
- "price": 47201,
+ "updated_at": "2026-12-19T21:12+00:00",
+ "price": 47200,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": true,
-   "detail": "Prix 47,201 $ vs prix réalisé 50,962 $ (MVRV 0.93)",
+   "detail": "Prix 47,200 $ vs prix réalisé 50,962 $ (MVRV 0.93)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
    "lag": "prix réalisé au 2026-12-12 (J-7, gratuit)"
   },
@@ -19,7 +19,7 @@
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Donnée indisponible",
+   "detail": "Positions ouvertes -1.0 % / 1 j · funding +0.0059 % · prix +3.7 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
@@ -33,14 +33,14 @@
   "candle": {
    "label": "Bougie de capitulation",
    "on": false,
-   "detail": "Donnée indisponible",
+   "detail": "2026-12-18 : amplitude 5.4 %, mèche basse 41 %, volume ×0.67 (plus-bas 43,774 $ → clôture 45,697 $)",
    "rule": "Amplitude ≥ 6 %, mèche basse ≥ 50 %, clôture dans la moitié haute, volume ≥ ×1.8",
    "lag": "clôture journalière (UTC)"
   },
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": true,
-   "detail": "Prime indisponible · ETF 18 Dec 2026 : +13 M$ (après 6 j de sorties)",
+   "detail": "Prime Coinbase +0.017 % · ETF 18 Dec 2026 : +13 M$ (après 6 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Donnée indisponible",
+  "detail": "Positions ouvertes -1.0 % · funding +0.0059 % · prix +3.7 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 3,
