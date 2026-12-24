@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-23T14:06+00:00",
+ "updated_at": "2026-12-24T14:09+00:00",
  "prices": {
-  "btc_usd": 46862,
-  "btc_24h_pct": 3.64,
-  "btc_mcap_usd": 943037967742.2703,
-  "brent_usd": 88.99,
-  "brent_14d_pct": -0.8,
-  "spx": 7349,
-  "spx_drawdown_pct": -6.0,
-  "nvda_drawdown_pct": -40.9,
-  "fear_greed": 10,
+  "btc_usd": 48466,
+  "btc_24h_pct": 3.46,
+  "btc_mcap_usd": 975722508002.428,
+  "brent_usd": 87.74,
+  "brent_14d_pct": -2.7,
+  "spx": 7378,
+  "spx_drawdown_pct": -5.6,
+  "nvda_drawdown_pct": -41.1,
+  "fear_greed": 13,
   "funding_rate_pct": 0.01,
-  "hashrate_30d_pct": -17.1,
+  "hashrate_30d_pct": -19.6,
   "etf_last_day_musd": 0.0,
-  "etf_flows_15d_musd": -1160.7,
-  "sox_drawdown_pct": -23.4,
-  "sox_10d_pct": 12.6,
-  "corr30_btc_brent": 0.18,
-  "corr30_btc_nasdaq": 0.51
+  "etf_flows_15d_musd": -605.2,
+  "sox_drawdown_pct": -25.6,
+  "sox_10d_pct": 6.5,
+  "corr30_btc_brent": 0.13,
+  "corr30_btc_nasdaq": 0.45
  },
  "judge": {
   "ceasefire": {
@@ -47,7 +47,7 @@
    "changed": false,
    "error": "HTTPError"
   },
-  "checked_at": "2026-12-23T14:06+00:00",
+  "checked_at": "2026-12-24T14:09+00:00",
   "note": "GROQ_API_KEY absent — jugements inchangés",
   "sentiment": {
    "sentiment": "euphoria",
@@ -58,10 +58,10 @@
   },
   "sentiment_posts": {
    "sentiment": "euphoria",
-   "evidence": "Titles like \"back to $410000\", \"eff u bears! 🧲 $52,000\", and \"word on the street is $50K today\" show strong price‑target hype and bullish bragging.",
+   "evidence": "‘Big Moon last night signifies big rally!’, ‘own this don’t trade it!’, ‘nice run!! Remember to take profit and be cautious, this is still high volatile.’",
    "confidence": "high",
    "sample_size": 24,
-   "stocktwits_bull_pct": 55
+   "stocktwits_bull_pct": 95
   }
  },
  "indicators": {
@@ -70,7 +70,7 @@
    "weight": 20,
    "score": 0,
    "state": "bad",
-   "detail": "Sorties nettes 15 j : -1161 M$",
+   "detail": "Sorties nettes 15 j : -605 M$",
    "flip": "Vert : 2-3 semaines d'entrées nettes cumulées"
   },
   "fed_pivot": {
@@ -84,9 +84,9 @@
   "oil_channel": {
    "label": "Canal pétrole → inflation",
    "weight": 5,
-   "score": 50,
-   "state": "warn",
-   "detail": "Brent 88.99 $ (-0.8 % / 14 j) — stabilisé · corr. 30 j BTC/Brent +0.18, BTC/Nasdaq +0.51",
+   "score": 100,
+   "state": "ok",
+   "detail": "Brent 87.74 $ (-2.7 % / 14 j) — détente · corr. 30 j BTC/Brent +0.13, BTC/Nasdaq +0.45",
    "flip": "Vert : Brent stable/en baisse plusieurs semaines ou désescalade actée"
   },
   "tech_contagion": {
@@ -94,7 +94,7 @@
    "weight": 10,
    "score": 75,
    "state": "ok",
-   "detail": "Semis -23.4 % vs plus haut, rebond +12.6 % / 10 séances — stress en cours d'absorption (NVDA -40.9 %) · corr. 30 j BTC/Brent +0.18, BTC/Nasdaq +0.51",
+   "detail": "Semis -25.6 % vs plus haut, rebond +6.5 % / 10 séances — stress en cours d'absorption (NVDA -41.1 %) · corr. 30 j BTC/Brent +0.13, BTC/Nasdaq +0.45",
    "flip": "Vert : semis qui se stabilisent/rebondissent après la purge, ou BTC qui se décorrèle du Nasdaq"
   },
   "cycle_clock": {
@@ -102,7 +102,7 @@
    "weight": 15,
    "score": 100,
    "state": "ok",
-   "detail": "J+443 depuis le top (fenêtre 363-384 j : dépassée)",
+   "detail": "J+444 depuis le top (fenêtre 363-384 j : dépassée)",
    "flip": "Vert : entrée dans la fenêtre du 4-17 octobre 2026"
   },
   "miners": {
@@ -110,7 +110,7 @@
    "weight": 10,
    "score": 0,
    "state": "bad",
-   "detail": "Hashrate -17.1 % / 30 j — capitulation active",
+   "detail": "Hashrate -19.6 % / 30 j — capitulation active",
    "flip": "Vert : hashrate qui remonte après la purge"
   },
   "leverage_purge": {
@@ -118,7 +118,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Stress partiel (F&G 10, NVDA -40.9 % vs plus haut 3 m)",
+   "detail": "Stress partiel (F&G 13, NVDA -41.1 % vs plus haut 3 m)",
    "flip": "Vert : liquidation majeure réalisée et absorbée"
   },
   "sentiment": {
@@ -126,15 +126,15 @@
    "weight": 10,
    "score": 20,
    "state": "bad",
-   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : euphorie · StockTwits 55% bullish — Titles like \"back to $410000\", \"eff u bears! 🧲 $52,000\", and \"word on the street is $50K today\" show strong price‑target hype and bullish bragging.",
+   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : euphorie · StockTwits 95% bullish — ‘Big Moon last night signifies big rally!’, ‘own this don’t trade it!’, ‘nice run!! Remember to take profit and be cautious, this is still high volatile.’",
    "flip": "Vert : capitulation ou apathie généralisée ('BTC est mort')"
   }
  },
- "score": 42,
+ "score": 44,
  "alerts": [
   {
    "key": "nvda",
-   "label": "NVDA -40.9 % vs plus haut — contagion IA possible",
+   "label": "NVDA -41.1 % vs plus haut — contagion IA possible",
    "changed": false,
    "justification": "",
    "source": ""
@@ -152,22 +152,22 @@
   ],
   "shallow_bottom": 57950,
   "shallow_drawdown_pct": -54.1,
-  "current_drawdown_pct": -62.9,
-  "days_since_ath": 443,
+  "current_drawdown_pct": -61.6,
+  "days_since_ath": 444,
   "calendar_norm_days": 390,
   "low_seen_days": 268,
   "v1_excess": "purgé/neutre",
-  "v1_detail": "rallye +-19% depuis $58k, funding 0.01%",
+  "v1_detail": "rallye +-16% depuis $58k, funding 0.01%",
   "v2_buyer": "institutionnel en retrait (sorties ETF)",
-  "v3_shock": "guerre Iran / pétrole $89 + contagion IA (NVDA -41%)",
+  "v3_shock": "guerre Iran / pétrole $88 + contagion IA (NVDA -41%)",
   "verdict": "Configuration mixte — le modèle n'a pas de branche dominante.",
   "lean": "indéterminé",
   "confidence": "faible (n=4 cycles ; V2-institutionnel non testé hors 2026)"
  },
  "corridor": {
-  "support": 50590,
-  "fair": 123390,
-  "resistance": 324515,
+  "support": 50626,
+  "fair": 123477,
+  "resistance": 324745,
   "projections": [
    {
     "cycle": "HC4 · halving 2024",
@@ -190,44 +190,44 @@
   "zone": "bas du corridor (historiquement bon marché)"
  },
  "ranges": {
-  "price": 46862,
-  "sigma_week_pct": 6.9,
-  "trend_ann_pct": -25,
+  "price": 48466,
+  "sigma_week_pct": 6.2,
+  "trend_ann_pct": -26,
   "bands": {
    "w1": {
-    "median": 46973,
-    "lo80": 42998,
-    "hi80": 51316,
-    "lo95": 41032,
-    "hi95": 53775
+    "median": 48570,
+    "lo80": 44841,
+    "hi80": 52609,
+    "lo95": 42985,
+    "hi95": 54881
    },
    "w4": {
-    "median": 47309,
-    "lo80": 39368,
-    "hi80": 56851,
-    "lo95": 35720,
-    "hi95": 62658
+    "median": 48883,
+    "lo80": 41274,
+    "hi80": 57896,
+    "lo95": 37738,
+    "hi95": 63320
    },
    "w13": {
-    "median": 48330,
-    "lo80": 33359,
-    "hi80": 70019,
-    "lo95": 27415,
-    "hi95": 85201
+    "median": 49836,
+    "lo80": 34969,
+    "hi80": 71024,
+    "lo95": 28989,
+    "hi95": 85674
    }
   },
   "levels": [
    {
     "level": 50000,
-    "prob_13w_pct": 74
+    "prob_13w_pct": 83
    },
    {
     "level": 60000,
-    "prob_13w_pct": 36
+    "prob_13w_pct": 40
    },
    {
     "level": 70000,
-    "prob_13w_pct": 15
+    "prob_13w_pct": 17
    },
    {
     "level": 100000,
@@ -240,11 +240,11 @@
   ],
   "calibration": {
    "w1": {
-    "n": 77,
-    "hit_pct": 75
+    "n": 78,
+    "hit_pct": 76
    },
    "w4": {
-    "n": 58,
+    "n": 59,
     "hit_pct": 29
    }
   },
@@ -254,7 +254,7 @@
    "next_tilt_ann_pct": -6,
    "next_change": "2027-04-19"
   },
-  "move_7d_pct": 6.5,
+  "move_7d_pct": 8.2,
   "regime_alert": false
  }
 }
