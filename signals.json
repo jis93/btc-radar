@@ -1,11 +1,11 @@
 {
- "updated_at": "2027-01-01T06:42+00:00",
- "price": 49331,
+ "updated_at": "2027-01-01T16:37+00:00",
+ "price": 49043,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": true,
-   "detail": "Prix 49,331 $ vs prix réalisé 49,458 $ (MVRV 1.00)",
+   "detail": "Prix 49,043 $ vs prix réalisé 49,458 $ (MVRV 0.99)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
    "lag": "prix réalisé au 2026-12-25 (J-7, gratuit)"
   },
@@ -19,14 +19,14 @@
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Positions ouvertes -1.7 % / 1 j · funding +0.0062 % · prix -3.5 % / 24 h",
+   "detail": "Positions ouvertes +0.0 % / 1 j · funding +0.0020 % · prix -0.4 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
   "resilience": {
    "label": "BTC résiste à une mauvaise séance tech",
    "on": false,
-   "detail": "Donnée indisponible",
+   "detail": "Séance du 2026-12-31 : semis -1.6 % · NVDA -1.3 % · BTC même jour -1.2 %",
    "rule": "Semis ≤ -3 % ou NVDA ≤ -5 % sur la séance, et BTC ≥ 0 le même jour — vendeurs épuisés",
    "lag": "temps réel"
   },
@@ -40,7 +40,7 @@
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": false,
-   "detail": "Prime Coinbase -0.013 % · ETF 31 Dec 2026 : +0 M$ (après 0 j de sorties)",
+   "detail": "Prime Coinbase -0.009 % · ETF 31 Dec 2026 : -32 M$ (après 0 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Positions ouvertes -1.7 % · funding +0.0062 % · prix -3.5 %",
+  "detail": "Positions ouvertes +0.0 % · funding +0.0020 % · prix -0.4 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 1,
