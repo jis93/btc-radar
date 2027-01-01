@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-31T14:50+00:00",
+ "updated_at": "2027-01-01T15:13+00:00",
  "prices": {
-  "btc_usd": 51042,
-  "btc_24h_pct": 4.56,
-  "btc_mcap_usd": 1027220880060.6589,
-  "brent_usd": 88.99,
-  "brent_14d_pct": 3.3,
-  "spx": 7289,
-  "spx_drawdown_pct": -6.8,
-  "nvda_drawdown_pct": -43.2,
+  "btc_usd": 48988,
+  "btc_24h_pct": -3.15,
+  "btc_mcap_usd": 985844770887.6898,
+  "brent_usd": 90.33,
+  "brent_14d_pct": 4.8,
+  "spx": 7266,
+  "spx_drawdown_pct": -7.1,
+  "nvda_drawdown_pct": -43.6,
   "fear_greed": 19,
-  "funding_rate_pct": 0.01,
-  "hashrate_30d_pct": -2.0,
-  "etf_last_day_musd": 0.0,
-  "etf_flows_15d_musd": -706.5,
-  "sox_drawdown_pct": -28.9,
-  "sox_10d_pct": 0.3,
-  "corr30_btc_brent": 0.15,
-  "corr30_btc_nasdaq": 0.39
+  "funding_rate_pct": 0.002,
+  "hashrate_30d_pct": -0.5,
+  "etf_last_day_musd": -32.4,
+  "etf_flows_15d_musd": -738.9,
+  "sox_drawdown_pct": -29.3,
+  "sox_10d_pct": -0.3,
+  "corr30_btc_brent": 0.12,
+  "corr30_btc_nasdaq": 0.4
  },
  "judge": {
   "ceasefire": {
@@ -47,7 +47,7 @@
    "changed": false,
    "error": "HTTPError"
   },
-  "checked_at": "2026-12-31T14:49+00:00",
+  "checked_at": "2027-01-01T15:13+00:00",
   "note": "GROQ_API_KEY absent — jugements inchangés",
   "sentiment": {
    "sentiment": "euphoria",
@@ -57,11 +57,11 @@
    "error": "HTTPError"
   },
   "sentiment_posts": {
-   "sentiment": "euphoria",
-   "evidence": "“Bitcoin bag holders… ‘we are so back!’”, “And just like that >BTC will never be under 50k again! ... march towards 320k”, “I just bought .5 BTC. Maybe I'm retarded but I'm done wondering what if”",
+   "sentiment": "fear",
+   "evidence": "“BREAKING: Bitcoin closes two consecutive years in the red for the first time in history.” and “Bitcoin has 1.5 hours to close above $50k or the bear market will continue for another year.”",
    "confidence": "high",
    "sample_size": 24,
-   "stocktwits_bull_pct": 73
+   "stocktwits_bull_pct": 43
   }
  },
  "indicators": {
@@ -70,7 +70,7 @@
    "weight": 20,
    "score": 0,
    "state": "bad",
-   "detail": "Sorties nettes 15 j : -706 M$",
+   "detail": "Sorties nettes 15 j : -739 M$",
    "flip": "Vert : 2-3 semaines d'entrées nettes cumulées"
   },
   "fed_pivot": {
@@ -83,18 +83,18 @@
   },
   "oil_channel": {
    "label": "Canal pétrole → inflation",
-   "weight": 6,
+   "weight": 5,
    "score": 50,
    "state": "warn",
-   "detail": "Brent 88.99 $ (+3.3 % / 14 j) — stabilisé · corr. 30 j BTC/Brent +0.15, BTC/Nasdaq +0.39",
+   "detail": "Brent 90.33 $ (+4.8 % / 14 j) — stabilisé · corr. 30 j BTC/Brent +0.12, BTC/Nasdaq +0.40",
    "flip": "Vert : Brent stable/en baisse plusieurs semaines ou désescalade actée"
   },
   "tech_contagion": {
    "label": "Contagion tech/IA",
-   "weight": 9,
+   "weight": 10,
    "score": 35,
    "state": "warn",
-   "detail": "Semis -28.9 % vs plus haut, +0.3 % / 10 séances — stress sans rebond (NVDA -43.2 %) · corr. 30 j BTC/Brent +0.15, BTC/Nasdaq +0.39",
+   "detail": "Semis -29.3 % vs plus haut, -0.3 % / 10 séances — stress sans rebond (NVDA -43.6 %) · corr. 30 j BTC/Brent +0.12, BTC/Nasdaq +0.40",
    "flip": "Vert : semis qui se stabilisent/rebondissent après la purge, ou BTC qui se décorrèle du Nasdaq"
   },
   "cycle_clock": {
@@ -102,7 +102,7 @@
    "weight": 15,
    "score": 100,
    "state": "ok",
-   "detail": "J+451 depuis le top (fenêtre 363-384 j : dépassée)",
+   "detail": "J+452 depuis le top (fenêtre 363-384 j : dépassée)",
    "flip": "Vert : entrée dans la fenêtre du 4-17 octobre 2026"
   },
   "miners": {
@@ -110,7 +110,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Hashrate -2.0 % / 30 j — purge en cours de stabilisation",
+   "detail": "Hashrate -0.5 % / 30 j — purge en cours de stabilisation",
    "flip": "Vert : hashrate qui remonte après la purge"
   },
   "leverage_purge": {
@@ -118,23 +118,23 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Stress partiel (F&G 19, NVDA -43.2 % vs plus haut 3 m)",
+   "detail": "Stress partiel (F&G 19, NVDA -43.6 % vs plus haut 3 m)",
    "flip": "Vert : liquidation majeure réalisée et absorbée"
   },
   "sentiment": {
    "label": "Sentiment réseaux (contrarien)",
    "weight": 10,
-   "score": 20,
-   "state": "bad",
-   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : euphorie · StockTwits 73% bullish — “Bitcoin bag holders… ‘we are so back!’”, “And just like that >BTC will never be under 50k again! ... march towards 320k”, “I just bought .5 BTC. Maybe I'm retarded but I'm done wondering what if”",
+   "score": 50,
+   "state": "warn",
+   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : peur · StockTwits 43% bullish — “BREAKING: Bitcoin closes two consecutive years in the red for the first time in history.” and “Bitcoin has 1.5 hours to close above $50k or the bear market will continue for another year.”",
    "flip": "Vert : capitulation ou apathie généralisée ('BTC est mort')"
   }
  },
- "score": 43,
+ "score": 46,
  "alerts": [
   {
    "key": "nvda",
-   "label": "NVDA -43.2 % vs plus haut — contagion IA possible",
+   "label": "NVDA -43.6 % vs plus haut — contagion IA possible",
    "changed": false,
    "justification": "",
    "source": ""
@@ -152,22 +152,22 @@
   ],
   "shallow_bottom": 57950,
   "shallow_drawdown_pct": -54.1,
-  "current_drawdown_pct": -59.6,
-  "days_since_ath": 451,
+  "current_drawdown_pct": -61.2,
+  "days_since_ath": 452,
   "calendar_norm_days": 390,
   "low_seen_days": 268,
   "v1_excess": "purgé/neutre",
-  "v1_detail": "rallye +-12% depuis $58k, funding 0.01%",
+  "v1_detail": "rallye +-15% depuis $58k, funding 0.002%",
   "v2_buyer": "institutionnel en retrait (sorties ETF)",
-  "v3_shock": "guerre Iran / pétrole $89 + contagion IA (NVDA -43%)",
+  "v3_shock": "guerre Iran / pétrole $90 + contagion IA (NVDA -44%)",
   "verdict": "Configuration mixte — le modèle n'a pas de branche dominante.",
   "lean": "indéterminé",
   "confidence": "faible (n=4 cycles ; V2-institutionnel non testé hors 2026)"
  },
  "corridor": {
-  "support": 50877,
-  "fair": 124090,
-  "resistance": 326356,
+  "support": 50913,
+  "fair": 124177,
+  "resistance": 326587,
   "projections": [
    {
     "cycle": "HC4 · halving 2024",
@@ -190,48 +190,48 @@
   "zone": "bas du corridor (historiquement bon marché)"
  },
  "ranges": {
-  "price": 51042,
-  "sigma_week_pct": 6.6,
+  "price": 48988,
+  "sigma_week_pct": 8.9,
   "trend_ann_pct": -23,
   "bands": {
    "w1": {
-    "median": 51176,
-    "lo80": 46996,
-    "hi80": 55727,
-    "lo95": 44923,
-    "hi95": 58298
+    "median": 49118,
+    "lo80": 43824,
+    "hi80": 55052,
+    "lo95": 41256,
+    "hi95": 58478
    },
    "w4": {
-    "median": 51578,
-    "lo80": 43143,
-    "hi80": 61663,
-    "lo95": 39251,
-    "hi95": 67777
+    "median": 49511,
+    "lo80": 39321,
+    "hi80": 62342,
+    "lo95": 34806,
+    "hi95": 70430
    },
    "w13": {
-    "median": 52806,
-    "lo80": 36599,
-    "hi80": 76190,
-    "lo95": 30144,
-    "hi95": 92507
+    "median": 50709,
+    "lo80": 32763,
+    "hi80": 78486,
+    "lo95": 26000,
+    "hi95": 98903
    }
   },
   "levels": [
    {
     "level": 50000,
-    "prob_13w_pct": 82
+    "prob_13w_pct": 85
    },
    {
     "level": 60000,
-    "prob_13w_pct": 52
+    "prob_13w_pct": 49
    },
    {
     "level": 70000,
-    "prob_13w_pct": 25
+    "prob_13w_pct": 26
    },
    {
     "level": 100000,
-    "prob_13w_pct": 2
+    "prob_13w_pct": 3
    },
    {
     "level": 126000,
@@ -240,21 +240,21 @@
   ],
   "calibration": {
    "w1": {
-    "n": 85,
-    "hit_pct": 76
+    "n": 86,
+    "hit_pct": 77
    },
    "w4": {
-    "n": 65,
-    "hit_pct": 28
+    "n": 66,
+    "hit_pct": 29
    }
   },
   "cycle": {
-   "years_since_halving": 2.7,
+   "years_since_halving": 2.71,
    "tilt_ann_pct": 37,
    "next_tilt_ann_pct": -6,
    "next_change": "2027-04-19"
   },
-  "move_7d_pct": 3.8,
+  "move_7d_pct": -1.7,
   "regime_alert": false
  }
 }
