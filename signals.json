@@ -1,46 +1,46 @@
 {
- "updated_at": "2026-12-31T23:29+00:00",
- "price": 49184,
+ "updated_at": "2027-01-01T06:42+00:00",
+ "price": 49331,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": true,
-   "detail": "Prix 49,184 $ vs prix réalisé 49,463 $ (MVRV 0.99)",
+   "detail": "Prix 49,331 $ vs prix réalisé 49,458 $ (MVRV 1.00)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
-   "lag": "prix réalisé au 2026-12-24 (J-7, gratuit)"
+   "lag": "prix réalisé au 2026-12-25 (J-7, gratuit)"
   },
   "sth": {
    "label": "Détenteurs récents en perte > 20 %",
    "on": false,
-   "detail": "Prix / revient des < 5 mois (57,199 $) = 0.86",
+   "detail": "Prix / revient des < 5 mois (57,201 $) = 0.86",
    "rule": "Ratio < 0.8 : ventes paniques des acheteurs récents",
-   "lag": "revient au 2026-12-24 (J-7)"
+   "lag": "revient au 2026-12-25 (J-7)"
   },
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Positions ouvertes -2.9 % / 1 j · funding +0.0050 % · prix -1.1 % / 24 h",
+   "detail": "Positions ouvertes -1.7 % / 1 j · funding +0.0062 % · prix -3.5 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
   "resilience": {
    "label": "BTC résiste à une mauvaise séance tech",
    "on": false,
-   "detail": "Séance du 2026-12-31 : semis -1.6 % · NVDA -1.3 % · BTC même jour -1.5 %",
+   "detail": "Donnée indisponible",
    "rule": "Semis ≤ -3 % ou NVDA ≤ -5 % sur la séance, et BTC ≥ 0 le même jour — vendeurs épuisés",
    "lag": "temps réel"
   },
   "candle": {
    "label": "Bougie de capitulation",
    "on": false,
-   "detail": "2026-12-30 : amplitude 5.2 %, mèche basse 16 %, volume ×0.65 (plus-bas 47,640 $ → clôture 49,949 $)",
+   "detail": "2026-12-31 : amplitude 5.7 %, mèche basse 18 %, volume ×0.87 (plus-bas 48,800 $ → clôture 49,316 $)",
    "rule": "Amplitude ≥ 6 %, mèche basse ≥ 50 %, clôture dans la moitié haute, volume ≥ ×1.8",
    "lag": "clôture journalière (UTC)"
   },
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": false,
-   "detail": "Prime Coinbase -0.010 % · ETF 31 Dec 2026 : +0 M$ (après 0 j de sorties)",
+   "detail": "Prime Coinbase -0.013 % · ETF 31 Dec 2026 : +0 M$ (après 0 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Positions ouvertes -2.9 % · funding +0.0050 % · prix -1.1 %",
+  "detail": "Positions ouvertes -1.7 % · funding +0.0062 % · prix -3.5 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 1,
@@ -139,8 +139,8 @@
   }
  ],
  "realized_cache": {
-  "realized": 49463,
-  "sth_realized": 57199,
-  "asof": "2026-12-24"
+  "realized": 49458,
+  "sth_realized": 57201,
+  "asof": "2026-12-25"
  }
 }
