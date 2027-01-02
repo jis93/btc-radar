@@ -1,11 +1,11 @@
 {
- "updated_at": "2027-01-02T05:58+00:00",
- "price": 46862,
+ "updated_at": "2027-01-02T13:33+00:00",
+ "price": 47036,
  "signals": {
   "realized": {
    "label": "Prix sous le prix réalisé (MVRV < 1)",
    "on": true,
-   "detail": "Prix 46,862 $ vs prix réalisé 49,453 $ (MVRV 0.95)",
+   "detail": "Prix 47,036 $ vs prix réalisé 49,453 $ (MVRV 0.95)",
    "rule": "Tout le marché est en perte en moyenne — signature des bottoms de cycle",
    "lag": "prix réalisé au 2026-12-26 (J-7, gratuit)"
   },
@@ -19,7 +19,7 @@
   "purge": {
    "label": "Journée de purge du levier",
    "on": false,
-   "detail": "Positions ouvertes -6.9 % / 1 j · funding +0.0008 % · prix -4.5 % / 24 h",
+   "detail": "Positions ouvertes -5.5 % / 1 j · funding +0.0014 % · prix -5.0 % / 24 h",
    "rule": "Positions ouvertes ≤ -8 % ET (funding ≤ -0.01 % ou prix ≤ -6 %) — ventes forcées",
    "lag": "temps réel"
   },
@@ -40,7 +40,7 @@
   "spot": {
    "label": "Retour des acheteurs au comptant",
    "on": false,
-   "detail": "Prime Coinbase +0.008 % · ETF 31 Dec 2026 : -32 M$ (après 0 j de sorties)",
+   "detail": "Prime Coinbase +0.010 % · ETF 31 Dec 2026 : -32 M$ (après 0 j de sorties)",
    "rule": "Prime Coinbase ≥ +0.08 % ou 1re entrée ETF après ≥ 5 j de sorties",
    "lag": "prime : temps réel · ETF : J-1"
   }
@@ -48,7 +48,7 @@
  "warning": {
   "label": "Hausse portée par le levier (ne pas courir après)",
   "on": false,
-  "detail": "Positions ouvertes -6.9 % · funding +0.0008 % · prix -4.5 %",
+  "detail": "Positions ouvertes -5.5 % · funding +0.0014 % · prix -5.0 %",
   "rule": "Positions ouvertes ≥ +5 %, funding ≥ +0,01 %, prix ≥ +3 % sur 24 h"
  },
  "active": 1,
