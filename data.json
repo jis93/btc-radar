@@ -1,17 +1,17 @@
 {
- "updated_at": "2027-01-01T15:13+00:00",
+ "updated_at": "2027-01-02T13:58+00:00",
  "prices": {
-  "btc_usd": 48988,
-  "btc_24h_pct": -3.15,
-  "btc_mcap_usd": 985844770887.6898,
+  "btc_usd": 46914,
+  "btc_24h_pct": -5.25,
+  "btc_mcap_usd": 944141987927.5499,
   "brent_usd": 90.33,
   "brent_14d_pct": 4.8,
   "spx": 7266,
   "spx_drawdown_pct": -7.1,
   "nvda_drawdown_pct": -43.6,
-  "fear_greed": 19,
-  "funding_rate_pct": 0.002,
-  "hashrate_30d_pct": -0.5,
+  "fear_greed": 12,
+  "funding_rate_pct": 0.0014,
+  "hashrate_30d_pct": 0.8,
   "etf_last_day_musd": -32.4,
   "etf_flows_15d_musd": -738.9,
   "sox_drawdown_pct": -29.3,
@@ -47,7 +47,7 @@
    "changed": false,
    "error": "HTTPError"
   },
-  "checked_at": "2027-01-01T15:13+00:00",
+  "checked_at": "2027-01-02T13:58+00:00",
   "note": "GROQ_API_KEY absent — jugements inchangés",
   "sentiment": {
    "sentiment": "euphoria",
@@ -58,10 +58,10 @@
   },
   "sentiment_posts": {
    "sentiment": "fear",
-   "evidence": "“BREAKING: Bitcoin closes two consecutive years in the red for the first time in history.” and “Bitcoin has 1.5 hours to close above $50k or the bear market will continue for another year.”",
+   "evidence": "“Saturday morning and the whole board is red… down 12 percent” and “Can Bitcoin survive 3 red years in a row? I don’t think so…”.",
    "confidence": "high",
    "sample_size": 24,
-   "stocktwits_bull_pct": 43
+   "stocktwits_bull_pct": 41
   }
  },
  "indicators": {
@@ -102,7 +102,7 @@
    "weight": 15,
    "score": 100,
    "state": "ok",
-   "detail": "J+452 depuis le top (fenêtre 363-384 j : dépassée)",
+   "detail": "J+453 depuis le top (fenêtre 363-384 j : dépassée)",
    "flip": "Vert : entrée dans la fenêtre du 4-17 octobre 2026"
   },
   "miners": {
@@ -110,7 +110,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Hashrate -0.5 % / 30 j — purge en cours de stabilisation",
+   "detail": "Hashrate +0.8 % / 30 j — purge en cours de stabilisation",
    "flip": "Vert : hashrate qui remonte après la purge"
   },
   "leverage_purge": {
@@ -118,7 +118,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Stress partiel (F&G 19, NVDA -43.6 % vs plus haut 3 m)",
+   "detail": "Stress partiel (F&G 12, NVDA -43.6 % vs plus haut 3 m)",
    "flip": "Vert : liquidation majeure réalisée et absorbée"
   },
   "sentiment": {
@@ -126,7 +126,7 @@
    "weight": 10,
    "score": 50,
    "state": "warn",
-   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : peur · StockTwits 43% bullish — “BREAKING: Bitcoin closes two consecutive years in the red for the first time in history.” and “Bitcoin has 1.5 hours to close above $50k or the bear market will continue for another year.”",
+   "detail": "Presse : neutre · Forums (24 posts Reddit/StockTwits/biz) : peur · StockTwits 41% bullish — “Saturday morning and the whole board is red… down 12 percent” and “Can Bitcoin survive 3 red years in a row? I don’t think so…”.",
    "flip": "Vert : capitulation ou apathie généralisée ('BTC est mort')"
   }
  },
@@ -152,12 +152,12 @@
   ],
   "shallow_bottom": 57950,
   "shallow_drawdown_pct": -54.1,
-  "current_drawdown_pct": -61.2,
-  "days_since_ath": 452,
+  "current_drawdown_pct": -62.9,
+  "days_since_ath": 453,
   "calendar_norm_days": 390,
   "low_seen_days": 268,
   "v1_excess": "purgé/neutre",
-  "v1_detail": "rallye +-15% depuis $58k, funding 0.002%",
+  "v1_detail": "rallye +-19% depuis $58k, funding 0.0014%",
   "v2_buyer": "institutionnel en retrait (sorties ETF)",
   "v3_shock": "guerre Iran / pétrole $90 + contagion IA (NVDA -44%)",
   "verdict": "Configuration mixte — le modèle n'a pas de branche dominante.",
@@ -165,9 +165,9 @@
   "confidence": "faible (n=4 cycles ; V2-institutionnel non testé hors 2026)"
  },
  "corridor": {
-  "support": 50913,
-  "fair": 124177,
-  "resistance": 326587,
+  "support": 50949,
+  "fair": 124265,
+  "resistance": 326817,
   "projections": [
    {
     "cycle": "HC4 · halving 2024",
@@ -190,44 +190,44 @@
   "zone": "bas du corridor (historiquement bon marché)"
  },
  "ranges": {
-  "price": 48988,
-  "sigma_week_pct": 8.9,
-  "trend_ann_pct": -23,
+  "price": 46914,
+  "sigma_week_pct": 9.9,
+  "trend_ann_pct": -24,
   "bands": {
    "w1": {
-    "median": 49118,
-    "lo80": 43824,
-    "hi80": 55052,
-    "lo95": 41256,
-    "hi95": 58478
+    "median": 47035,
+    "lo80": 41425,
+    "hi80": 53405,
+    "lo95": 38732,
+    "hi95": 57118
    },
    "w4": {
-    "median": 49511,
-    "lo80": 39321,
-    "hi80": 62342,
-    "lo95": 34806,
-    "hi95": 70430
+    "median": 47400,
+    "lo80": 36760,
+    "hi80": 61119,
+    "lo95": 32132,
+    "hi95": 69921
    },
    "w13": {
-    "median": 50709,
-    "lo80": 32763,
-    "hi80": 78486,
-    "lo95": 26000,
-    "hi95": 98903
+    "median": 48511,
+    "lo80": 30304,
+    "hi80": 77657,
+    "lo95": 23623,
+    "hi95": 99620
    }
   },
   "levels": [
    {
     "level": 50000,
-    "prob_13w_pct": 85
+    "prob_13w_pct": 76
    },
    {
     "level": 60000,
-    "prob_13w_pct": 49
+    "prob_13w_pct": 44
    },
    {
     "level": 70000,
-    "prob_13w_pct": 26
+    "prob_13w_pct": 24
    },
    {
     "level": 100000,
@@ -235,17 +235,17 @@
    },
    {
     "level": 126000,
-    "prob_13w_pct": 0
+    "prob_13w_pct": 1
    }
   ],
   "calibration": {
    "w1": {
-    "n": 86,
+    "n": 87,
     "hit_pct": 77
    },
    "w4": {
-    "n": 66,
-    "hit_pct": 29
+    "n": 67,
+    "hit_pct": 30
    }
   },
   "cycle": {
@@ -254,7 +254,7 @@
    "next_tilt_ann_pct": -6,
    "next_change": "2027-04-19"
   },
-  "move_7d_pct": -1.7,
+  "move_7d_pct": -4.8,
   "regime_alert": false
  }
 }
